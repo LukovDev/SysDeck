@@ -97,8 +97,3 @@ LibreHardwareMonitor 0.9.6 использует драйвер PawnIO: если 
 
 ### Благодарности
 [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) - проект с открытым кодом (MPL-2.0).
-
-#
-
-### Связь со мной:
-#### [Telegram](https://t.me/mr_lukov)
